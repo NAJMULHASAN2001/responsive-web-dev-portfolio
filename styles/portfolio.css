@@ -176,7 +176,8 @@ padding:10px 20px ;
     display: none;
 }
 @media screen and (max-width:576px){
-    .skills-container, .resume-container, footer, .about-items{
+    .skills-container, .resume-container, footer,
+     .about-items, .nav, .banner, nav{
         flex-direction: column;
     }
    footer, .about{
@@ -188,6 +189,14 @@ padding:10px 20px ;
    footer input[type="text"], footer input[type="email"], footer textarea{
     width: calc(100% - 40px);
    }
-   
+   .banner-profile-pic{
+    width: 100%;
+   }
+   .header{
+    background-image: none;
+   }
+   .btn-primary{
+    margin-bottom: 20px;
+   }
 }
 
